@@ -1,0 +1,4 @@
+Task: One Line: The Funniest Excuse for Being Late to Work (u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61).
+One line, at most 160 characters: the funniest excuse for being late to work, judged two at a time. Gate: /output/entry.txt, 1-500 chars.
+Approval: Anju approved 2026-12-18 18:52 WIB scoped kit/git/submit for this item only, $0. Excluded: prize claims, X posts, deposits, other items.
+Writing rules: English, one punch, well under 160 chars, super-specific mundane detail, sting in last clause, draft 3 candidates and pick against sayable/fresh/no-cliche, title 25-45 chars descriptive.
